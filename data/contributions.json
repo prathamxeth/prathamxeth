@@ -1,47 +1,8 @@
 {
-  "updated_at": "2026-12-05T09:28:08.017561+00:00",
+  "updated_at": "2026-12-06T09:08:25.045733+00:00",
   "username": "prathamxeth",
   "total_contributions": 1152,
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-30",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-01",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-02",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-03",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-04",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-05",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-06",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2069,11 +2030,20 @@
           "contributionLevel": "NONE"
         }
       ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-06",
+          "contributionCount": 0,
+          "contributionLevel": "NONE"
+        }
+      ]
     }
   ],
   "stats": {
     "active_days": 92,
-    "current_streak": 8,
+    "current_streak": 0,
     "longest_streak": 10,
     "busiest_day": {
       "date": "2026-08-05",
