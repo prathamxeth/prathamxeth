@@ -49,13 +49,13 @@
     </text>
 
     <text x="30" y="88" class="font-mono" fill="#949DB2" font-size="12">
-      Dynamic Notch Audio Transcription &amp; Neural Translation for macOS with live waveform visualizers.
+      Dynamic Island audio transcription &amp; real-time neural translation for the MacBook notch. Built w
     </text>
 
-    <rect x="30" y="102" width="84.8" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="40" y="116" class="font-mono" fill="#949DB2" font-size="10.5">macOS 14+</text><rect x="122.8" y="102" width="84.8" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="132.8" y="116" class="font-mono" fill="#949DB2" font-size="10.5">Swift 6.0</text><rect x="215.6" y="102" width="113.6" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="225.6" y="116" class="font-mono" fill="#949DB2" font-size="10.5">Apple Silicon</text><rect x="337.2" y="102" width="120.8" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="347.2" y="116" class="font-mono" fill="#949DB2" font-size="10.5">Audio Pipeline</text>
+    <rect x="30" y="102" width="113.6" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="40" y="116" class="font-mono" fill="#949DB2" font-size="10.5">apple-silicon</text><rect x="151.60000000000002" y="102" width="120.8" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="161.60000000000002" y="116" class="font-mono" fill="#949DB2" font-size="10.5">dynamic-island</text><rect x="280.40000000000003" y="102" width="149.6" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="290.40000000000003" y="116" class="font-mono" fill="#949DB2" font-size="10.5">live-transcription</text><rect x="438.0" y="102" width="56.0" height="22" rx="5" fill="#090B10" stroke="#323C54" /><text x="448.0" y="116" class="font-mono" fill="#949DB2" font-size="10.5">macos</text>
 
-    <circle cx="730" cy="58" r="5" fill="#FA7343" />
-    <text x="742" y="62" class="font-mono" fill="#F4F5F8" font-size="12">Swift</text>
+    <circle cx="730" cy="58" r="5" fill="#dea584" />
+    <text x="742" y="62" class="font-mono" fill="#F4F5F8" font-size="12">Rust</text>
     <text x="870" y="62" class="font-mono" fill="#949DB2" font-size="12" text-anchor="end">
       ★ 0 · ⑂ 0
     </text>

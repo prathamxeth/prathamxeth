@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T07:44:32.223603+00:00",
+  "updated_at": "2026-12-23T07:34:32.162284+00:00",
   "username": "prathamxeth",
-  "total_contributions": 1152,
+  "total_contributions": 1167,
   "weeks": [
     {
       "contributionDays": [
@@ -1533,8 +1533,8 @@
         },
         {
           "date": "2026-09-21",
-          "contributionCount": 1,
-          "contributionLevel": "FIRST_QUARTILE"
+          "contributionCount": 0,
+          "contributionLevel": "NONE"
         },
         {
           "date": "2026-09-22",
@@ -2016,8 +2016,8 @@
         },
         {
           "date": "2026-12-17",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
+          "contributionCount": 3,
+          "contributionLevel": "FIRST_QUARTILE"
         },
         {
           "date": "2026-12-18",
@@ -2045,6 +2045,11 @@
         },
         {
           "date": "2026-12-22",
+          "contributionCount": 13,
+          "contributionLevel": "SECOND_QUARTILE"
+        },
+        {
+          "date": "2026-12-23",
           "contributionCount": 0,
           "contributionLevel": "NONE"
         }
@@ -2052,8 +2057,8 @@
     }
   ],
   "stats": {
-    "active_days": 92,
-    "current_streak": 0,
+    "active_days": 93,
+    "current_streak": 1,
     "longest_streak": 10,
     "busiest_day": {
       "date": "2026-08-05",
@@ -2103,7 +2108,7 @@
       {
         "ym": "2026-09",
         "label": "SEP",
-        "count": 22
+        "count": 21
       },
       {
         "ym": "2026-10",
@@ -2118,7 +2123,7 @@
       {
         "ym": "2026-12",
         "label": "DEC",
-        "count": 18
+        "count": 34
       }
     ]
   },
@@ -2132,6 +2137,23 @@
       "language": "TypeScript",
       "language_color": "#3178c6",
       "topics": []
+    },
+    {
+      "name": "LiveScript",
+      "description": "Dynamic Island audio transcription & real-time neural translation for the MacBook notch. Built with Tauri v2, Rust, React, and on-device Apple Silicon speech recognition.",
+      "url": "https://github.com/prathamxeth/LiveScript",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "language_color": "#dea584",
+      "topics": [
+        "apple-silicon",
+        "dynamic-island",
+        "live-transcription",
+        "macos",
+        "notch",
+        "react"
+      ]
     },
     {
       "name": "PALZEE-ANDROID",
